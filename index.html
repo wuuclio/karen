@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>築見台灣｜預售屋資訊平台</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="頁首">
+    <a class="標誌" href="#首頁"><span>築見</span>台灣</a>
+    <nav>
+      <a href="#市場">市場脈動</a><a href="#建案">精選建案</a><a href="#文章">專家觀點</a>
+    </nav>
+    <button class="電話按鈕" data-開啟="預約">☎ 預約賞屋</button>
+  </header>
+
+  <main id="首頁">
+    <section class="首屏">
+      <div class="首屏文字">
+        <p class="小標">為每一個家的想像，找到對的位置</p>
+        <h1>遇見，<em>理想的未來居所</em></h1>
+        <p class="說明">整合全台預售屋資訊、市場數據與專業觀點，陪您從看懂市場開始，安心成家。</p>
+        <div class="搜尋盒">
+          <span>⌕</span><input id="搜尋輸入" aria-label="搜尋建案" placeholder="想住在哪裡？輸入行政區或建案名稱">
+          <button id="搜尋按鈕">開始找房</button>
+        </div>
+        <div class="熱門"><b>熱門搜尋</b><button>台北市</button><button>新北市</button><button>桃園青埔</button><button>台中七期</button></div>
+      </div>
+      <div class="建築剪影"><div class="太陽"></div><i></i><i></i><i></i><i></i><i></i><p>2026<br><span>居住的美好想像</span></p></div>
+    </section>
+
+    <section class="數據區" id="市場">
+      <div class="標題列"><div><p class="小標">市場脈動</p><h2>房市，用數據說話</h2></div><p>掌握最新預售市場趨勢<br>做出更有把握的購屋決定</p></div>
+      <div class="數據格">
+        <article><span>全台預售屋均價</span><strong>53.8 <small>萬／坪</small></strong><b class="上升">↑ 2.6%</b><p>較上季</p></article>
+        <article><span>本月新案公開</span><strong>126 <small>案</small></strong><b class="上升">↑ 14 案</b><p>較上月</p></article>
+        <article><span>購屋信心指數</span><strong>74.2 <small>點</small></strong><b class="下降">↓ 1.3 點</b><p>較上月</p></article>
+        <article class="行情"><span>五都近一年均價走勢</span><div class="曲線"><svg viewBox="0 0 300 90" preserveAspectRatio="none"><path d="M0 72 C30 70 45 56 70 62 S112 40 140 47 S184 28 210 40 S257 11 300 18" fill="none" stroke="currentColor" stroke-width="3"/><path d="M0 72 C30 70 45 56 70 62 S112 40 140 47 S184 28 210 40 S257 11 300 18 V90 H0Z" fill="currentColor" opacity=".09"/></svg></div><p>2025.08　　2026.08</p></article>
+      </div>
+    </section>
+
+    <section class="建案區" id="建案">
+      <div class="標題列"><div><p class="小標">精選建案</p><h2>正在發生的城市風景</h2></div><a href="#建案" class="文字連結">探索所有建案　→</a></div>
+      <div class="篩選"><button class="選中">全部地區</button><button>雙北地區</button><button>桃園新竹</button><button>台中彰投</button><button>南部地區</button></div>
+      <div class="建案格" id="建案列表">
+        <article class="建案卡" data-名稱="三本千晴"><div class="照片 千晴"><span>桃園市・中壢區</span><b>建案實景</b></div><div class="卡內容"><p>三本千晴</p><h3>青埔生活圈的現代綠意居所</h3><small>2－4 房　｜　28－52 坪</small><div><strong>46 <small>萬／坪起</small></strong><button data-建案="三本千晴" data-開啟="預約">預約賞屋</button></div></div></article>
+        <article class="建案卡" data-名稱="國美森遇"><div class="照片 森遇"><span>台北市・信義區</span><b>建案實景</b></div><div class="卡內容"><p>國美森遇</p><h3>公園首排，靜謐與繁華並存</h3><small>3－4 房　｜　36－68 坪</small><div><strong>98 <small>萬／坪起</small></strong><button data-建案="國美森遇" data-開啟="預約">預約賞屋</button></div></div></article>
+        <article class="建案卡" data-名稱="松雍"><div class="照片 松雍"><span>台北市・信義區</span><b>建案實景</b></div><div class="卡內容"><p>松雍</p><h3>信義核心，收藏一座城市綠洲</h3><small>2－3 房　｜　26－45 坪</small><div><strong>72 <small>萬／坪起</small></strong><button data-建案="松雍" data-開啟="預約">預約賞屋</button></div></div></article>
+      </div>
+    </section>
+
+    <section class="文章區" id="文章"><div class="標題列"><div><p class="小標">專家觀點</p><h2>懂房，更懂你的選擇</h2></div><a href="#文章" class="文字連結">閱讀更多文章　→</a></div><div class="文章格"><article class="主文章"><div><p>市場解析　・　2026.08.18</p><h3>預售屋該怎麼挑？<br>從區位、格局到付款計畫一次看懂</h3><a href="#文章">閱讀全文　→</a></div></article><div class="文章列表"><article><span>01</span><div><p>購屋指南　・　2026.08.12</p><h3>簽約前必看：預售屋合約的 5 個關鍵字</h3></div><b>→</b></article><article><span>02</span><div><p>市場解析　・　2026.08.05</p><h3>軌道經濟下一站：三大潛力生活圈觀察</h3></div><b>→</b></article><article><span>03</span><div><p>居家靈感　・　2026.07.28</p><h3>小宅放大術：28 坪也能住得舒心有餘裕</h3></div><b>→</b></article></div></div></section>
+
+    <section class="諮詢區"><div><p class="小標">需要一點方向嗎？</p><h2>讓找房，成為一件<br><em>令人期待的事</em></h2><p>留下聯絡方式，專屬顧問將為您整理合適建案。</p><button data-開啟="預約">安排賞屋諮詢　→</button></div><div class="圓形字">HOME ・ FIND ・ YOUR ・ HOME ・ FIND ・ YOUR ・</div></section>
+  </main>
+  <main id="專家文章頁" hidden>
+    <section class="文章頁首">
+      <button class="返回首頁" id="返回首頁">←　返回首頁</button>
+      <p class="小標">專家觀點</p><h1>把購屋這件事，<br>說得更清楚一些。</h1>
+      <p>由房市觀察者、代銷顧問與空間設計師，陪你讀懂每一個成家的決定。</p>
+    </section>
+    <section class="文章總覽">
+      <div class="文章分類"><button class="選中">所有文章</button><button>市場解析</button><button>購屋指南</button><button>居家靈感</button></div>
+      <article class="置頂文章"><div class="置頂照片"></div><div><p class="小標">本週精選　・　2026.08.18</p><h2>預售屋該怎麼挑？從區位、格局到付款計畫一次看懂</h2><p>第一次看預售屋，先別急著被樣品屋打動。從生活圈、格局尺度到工程付款，我們整理出最實用的評估順序。</p><a href="#專家文章頁">閱讀全文　→</a></div></article>
+      <div class="完整文章格">
+        <article><p>購屋指南　・　2026.08.12</p><h3>簽約前必看：預售屋合約的 5 個關鍵字</h3><span>從付款節奏、交屋日期到違約條款，先把權益看仔細。</span><a href="#專家文章頁">閱讀全文　→</a></article>
+        <article><p>市場解析　・　2026.08.05</p><h3>軌道經濟下一站：三大潛力生活圈觀察</h3><span>捷運開通如何改變日常半徑，也重新定義置產機會。</span><a href="#專家文章頁">閱讀全文　→</a></article>
+        <article><p>居家靈感　・　2026.07.28</p><h3>小宅放大術：28 坪也能住得舒心有餘裕</h3><span>留白、動線與收納三個核心，打造耐住的生活空間。</span><a href="#專家文章頁">閱讀全文　→</a></article>
+        <article><p>市場解析　・　2026.07.17</p><h3>房市盤整期，首購族該等還是該看？</h3><span>用自身資金條件與持有時間，找出不焦慮的購屋節奏。</span><a href="#專家文章頁">閱讀全文　→</a></article>
+        <article><p>購屋指南　・　2026.07.06</p><h3>樣品屋看門道：六個細節檢查清單</h3><span>別只看裝潢，尺寸、採光與設備規格更該仔細確認。</span><a href="#專家文章頁">閱讀全文　→</a></article>
+        <article><p>居家靈感　・　2026.06.23</p><h3>買房前，先想像你的週末會怎麼過</h3><span>真正適合的家，從你的生活習慣與理想日常開始。</span><a href="#專家文章頁">閱讀全文　→</a></article>
+      </div>
+    </section>
+  </main>
+  <footer><a class="標誌" href="#首頁"><span>築見</span>台灣</a><p>© 2026 築見台灣　｜　預售屋資訊平台</p><div><a href="#市場">市場資訊</a><a href="#建案">建案導覽</a><a href="#文章">專家文章</a></div></footer>
+  <button class="行動預約" data-開啟="預約">☎　預約賞屋</button><button class="連結按鈕" id="連結按鈕" aria-label="加入連結">LINE</button>
+  <div class="遮罩" id="遮罩"><section class="彈窗"><button class="關閉" aria-label="關閉">×</button><p class="小標">專人賞屋服務</p><h2>預約，遇見理想居所</h2><p id="建案提示">填寫資料後，我們將以電話傳送驗證碼。</p><form id="預約表單"><label>您的姓名<input required placeholder="請輸入姓名"></label><label>手機號碼<input id="手機" required inputmode="numeric" maxlength="10" placeholder="例：0912345678"></label><label>感興趣的建案<select id="建案選擇"><option>請選擇建案</option><option>森映青埔</option><option>沐光天璽</option><option>拾光雲品</option></select></label><button class="送出" type="submit">發送電話驗證碼</button></form><form id="驗證表單" hidden><label>請輸入六位數驗證碼<input id="驗證碼" inputmode="numeric" maxlength="6" placeholder="••••••"></label><button class="送出" type="submit">完成預約</button></form><p class="提示" id="提示"></p></section></div>
+  <script src="script.js"></script>
+</body>
+</html>
