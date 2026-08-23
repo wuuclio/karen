@@ -82,3 +82,21 @@ document.querySelector('#返回首頁').addEventListener('click', () => {
   window.scrollTo(0, 0);
 });
 if (window.location.hash === '#專家文章頁') 開啟文章頁();
+
+// 重新設計後的預約與搜尋互動。
+const 新遮罩 = document.querySelector('#新遮罩');
+document.querySelector('#新預約按鈕').addEventListener('click', () => 新遮罩.classList.add('開啟'));
+document.querySelector('#行動區預約').addEventListener('click', () => 新遮罩.classList.add('開啟'));
+document.querySelector('#關閉新預約').addEventListener('click', () => 新遮罩.classList.remove('開啟'));
+新遮罩.addEventListener('click', 事件 => { if (事件.target === 新遮罩) 新遮罩.classList.remove('開啟'); });
+document.querySelector('#發送新驗證').addEventListener('click', () => {
+  const 手機 = document.querySelector('#新手機').value;
+  document.querySelector('#新預約提示').textContent = /^09\d{8}$/.test(手機) ? '驗證碼已發送，顧問將盡快與您聯繫。' : '請輸入正確的十位數台灣手機號碼。';
+});
+document.querySelector('#新搜尋按鈕').addEventListener('click', () => {
+  const 關鍵字 = document.querySelector('#新搜尋輸入').value.trim();
+  document.querySelectorAll('#新建案列表 article').forEach(卡片 => {
+    卡片.hidden = 關鍵字 && !卡片.dataset.搜尋.includes(關鍵字);
+  });
+  document.querySelector('#新建案').scrollIntoView({ behavior: 'smooth' });
+});
